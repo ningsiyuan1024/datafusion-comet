@@ -28,4 +28,5 @@ pub(crate) mod datetime_rebase;
 mod field_resolver;
 pub(crate) mod file_error_context;
 mod name_fold;
+mod scan_decode_memory;
 pub(crate) mod objectstore;
